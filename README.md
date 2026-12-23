@@ -46,7 +46,7 @@ C(2j/N) = (2 / (N·D²)) · Σ_i H[i]·(D − H[i+j]), for j = −(N−1), …, 
 
 The steps, in order:
 
-1. **Start from Sam2026p.** That is J. P. Samar's 219,136-cell witness at D = 2^128, which descends from Sun2026-1b through Tir2026-1b-v4 and PF2026-1b. It was polished at 219,136 cells to 0.38085483628832420741.
+1. **Start from Sam2026p.** That is J. P. Samar's 219,136-cell witness at D = 2^128, which Samar built by refining Sun2026-1b's 54,784-cell witness. It was polished at 219,136 cells to 0.38085483628832420741.
 2. **Average in blocks of 4, down to 54,784 cells.** The exact block averages keep the mass exactly. One such average scored 0.38085483628832360580, already below Sam2026p, so going back to Sun's coarser grid lost nothing that further polishing could not win back.
 3. **Polish at 54,784 cells by smoothed linear programming with exact lifts.** This took several hundred rounds over several agent runs, reaching 0.38085483628832331931 and then 0.38085483628832327422. One round:
    - Linearise every grid correlation at the current heights.
@@ -60,9 +60,13 @@ Every accepted step was scored with exact integer arithmetic; floating-point val
 
 ## Credit chain
 
-Our polishing → Sam2026p (J. P. Samar) → PF2026-1b (pinfloyd) → Tir2026-1b-v4 (N. Tiruviluamala) → Sun2026-1b (S. Sun) → Qua2026 (QUANTÆGIS) → Corollary Labs' 6,848-cell witness.
+Our polishing → Sam2026p (J. P. Samar) → Sun2026-1b (S. Sun) → Qua2026 (QUANTÆGIS) → Corollary Labs' 6,848-cell witness.
 
-Ivers2026b, Lee2026d and NW2026H were used only as comparators in the analysis below.
+Tir2026-1b-v4 (N. Tiruviluamala) and PF2026-1b (pinfloyd) are related leaderboard entries that also refine Sun2026-1b, but they are not ancestors of this witness. Ivers2026b, Lee2026d and NW2026H were used only as comparators in the analysis below.
+
+## License
+
+MIT; see `LICENSE`. The witness is derived from Samar's MIT-licensed witness, whose license notice and upstream attribution are reproduced unchanged in `SEED_LICENSE_1b.txt`.
 
 ## What we learned about the Sun2026-1b jump
 
